@@ -1,0 +1,14 @@
+68 cooper
+28 john
+46 george
+38 bob
+22 mike
+40 james
+..... 0
+..... 0
+..... 0
+..... 0
+..... 0
+48 j
+52 l
+58 jim
